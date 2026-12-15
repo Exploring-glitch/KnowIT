@@ -74,6 +74,7 @@ export default function ProblemSection() {
         ))}
 
         <Box
+          className="about-lift"
           sx={{
             ...softCardSx,
             p: { xs: 1.85, sm: 2.1 },
