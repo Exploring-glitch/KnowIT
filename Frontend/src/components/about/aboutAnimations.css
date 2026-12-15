@@ -8,7 +8,7 @@
 }
 
 .about-pop {
-  animation: about-pop 0.7s ease both;
+  animation: about-pop 0.7s ease backwards;
 }
 
 .about-pop--delay-1 {
