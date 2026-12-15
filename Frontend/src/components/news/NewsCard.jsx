@@ -33,7 +33,10 @@ export default function NewsCard({ article }) {
         component="img"
         src={article.image}
         alt={article.imageAlt}
+        width={1200}
+        height={675}
         loading="lazy"
+        decoding="async"
         sx={{ display: 'block', width: '100%', aspectRatio: '16 / 9', objectFit: 'cover', bgcolor: '#fbfaff' }}
       />
 

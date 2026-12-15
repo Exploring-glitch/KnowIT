@@ -156,6 +156,9 @@ export default function PremiumHero({ onExplorePlans }) {
             component="img"
             src={premiumIllustration}
             alt="A premium KnowIT card with a crown, a verified shield and floating checkmarks in the KnowIT pastel colours."
+            width={640}
+            height={520}
+            decoding="async"
             className="premium-float"
             sx={{
               position: 'relative',

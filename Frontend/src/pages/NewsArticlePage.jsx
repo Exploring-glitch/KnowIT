@@ -103,6 +103,9 @@ export default function NewsArticlePage({ slug }) {
               component="img"
               src={article.image}
               alt={article.imageAlt}
+              width={1200}
+              height={675}
+              decoding="async"
               sx={{
                 display: 'block',
                 width: '100%',

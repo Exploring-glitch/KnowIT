@@ -31,6 +31,9 @@ export default function LanguagesSection() {
             component="img"
             src={multilingualIllustration}
             alt="Speech bubbles in English, Hindi and Bengali connected through a shared verification hub."
+            width={600}
+            height={360}
+            decoding="async"
             className="about-float about-float--slow"
             sx={{ display: 'block', width: '100%', maxWidth: 520, height: 'auto', mx: 'auto' }}
           />

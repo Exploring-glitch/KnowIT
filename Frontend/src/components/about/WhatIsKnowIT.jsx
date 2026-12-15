@@ -59,6 +59,9 @@ export default function WhatIsKnowIT() {
             component="img"
             src={whatIsKnowitIllustration}
             alt="Text, links, images, video and audio flow into a KnowIT analysis screen that returns a verified result."
+            width={600}
+            height={440}
+            decoding="async"
             className="about-float about-float--slow"
             sx={{ position: 'relative', zIndex: 1, display: 'block', width: '100%', maxWidth: 520, height: 'auto', mx: 'auto' }}
           />
