@@ -37,7 +37,14 @@ export default function NewsCard({ article }) {
         height={675}
         loading="lazy"
         decoding="async"
-        sx={{ display: 'block', width: '100%', aspectRatio: '16 / 9', objectFit: 'cover', bgcolor: '#fbfaff' }}
+        sx={{
+          display: 'block',
+          width: '100%',
+          height: 'auto',
+          aspectRatio: '16 / 9',
+          objectFit: 'cover',
+          bgcolor: '#fbfaff',
+        }}
       />
 
       <Box sx={{ p: { xs: 2, sm: 2.25 }, display: 'flex', flexDirection: 'column', flexGrow: 1, minWidth: 0 }}>
