@@ -3,6 +3,7 @@ import ArrowForwardRoundedIcon from '@mui/icons-material/ArrowForwardRounded';
 import CalendarMonthOutlinedIcon from '@mui/icons-material/CalendarMonthOutlined';
 import NewsCategoryChip from './NewsCategoryChip';
 import NewsSourceLink from './NewsSourceLink';
+import { NEWS_IMAGE_SIZE } from '../../data/newsData';
 import { headlineButtonSx } from './newsStyles';
 import { newsArticlePath, navigate } from '../../router/hashRoute';
 
@@ -33,8 +34,8 @@ export default function NewsCard({ article }) {
         component="img"
         src={article.image}
         alt={article.imageAlt}
-        width={1200}
-        height={675}
+        width={NEWS_IMAGE_SIZE.width}
+        height={NEWS_IMAGE_SIZE.height}
         loading="lazy"
         decoding="async"
         sx={{

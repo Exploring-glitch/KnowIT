@@ -22,6 +22,10 @@ export const NEWS_CATEGORIES = [
 
 export const TRUSTED_SOURCE = 'The Times of India';
 
+// Every news illustration is drawn on a 16:9 canvas (1200 x 675). The cards and the
+// article page reuse this so the reserved space cannot drift from the artwork.
+export const NEWS_IMAGE_SIZE = { width: 1200, height: 675 };
+
 export const newsArticles = [
   {
     id: 'toi-ai-rotis',

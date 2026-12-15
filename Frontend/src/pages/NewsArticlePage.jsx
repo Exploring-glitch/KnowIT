@@ -9,7 +9,7 @@ import SiteNavbar from '../components/site/SiteNavbar';
 import NewsCategoryChip from '../components/news/NewsCategoryChip';
 import NewsSourceLink from '../components/news/NewsSourceLink';
 import StayUpdatedSection from '../components/news/StayUpdatedSection';
-import { getNewsArticleBySlug } from '../data/newsData';
+import { getNewsArticleBySlug, NEWS_IMAGE_SIZE } from '../data/newsData';
 import { navigate, ROUTES } from '../router/hashRoute';
 
 export default function NewsArticlePage({ slug }) {
@@ -103,8 +103,8 @@ export default function NewsArticlePage({ slug }) {
               component="img"
               src={article.image}
               alt={article.imageAlt}
-              width={1200}
-              height={675}
+              width={NEWS_IMAGE_SIZE.width}
+              height={NEWS_IMAGE_SIZE.height}
               decoding="async"
               sx={{
                 display: 'block',
