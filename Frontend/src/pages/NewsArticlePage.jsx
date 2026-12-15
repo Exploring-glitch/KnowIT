@@ -109,6 +109,7 @@ export default function NewsArticlePage({ slug }) {
               sx={{
                 display: 'block',
                 width: '100%',
+                height: 'auto',
                 aspectRatio: { xs: '16 / 10', sm: '16 / 8' },
                 maxHeight: 420,
                 objectFit: 'cover',
