@@ -7,6 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "check:history": "node scripts/verify-history-matches.mjs",
+    "check:assets": "node scripts/verify-svg-dimensions.mjs",
+    "check": "npm run lint && npm run check:history && npm run check:assets && npm run build",
     "lint": "oxlint",
     "preview": "vite preview",
     "deploy": "gh-pages -d dist"
